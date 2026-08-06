@@ -1,6 +1,7 @@
 ---
 import { useTranslations } from "@/i18n";
 import config from "@/config";
+import IconBookOpen from "@/assets/icons/IconBookOpen.svg";
 
 type Heading = { depth: number; slug: string; text: string };
 type Props = { headings: Heading[] };
@@ -15,11 +16,18 @@ const t = useTranslations(locale);
 {
   items.length > 0 && (
     <aside class="toc text-sm" aria-label={t.post.tableOfContents}>
-      <details class="border-border bg-background/80 rounded border p-3 md:hidden">
-        <summary class="cursor-pointer font-medium">
-          {t.post.tableOfContents}
+      <details class="toc-mobile fixed start-4 bottom-8 z-50 md:hidden">
+        <summary
+          class="bg-background/80 border-border flex size-12 cursor-pointer list-none items-center justify-center rounded-full border shadow-lg backdrop-blur-lg marker:hidden"
+          title={t.post.tableOfContents}
+          aria-label={t.post.tableOfContents}
+        >
+          <IconBookOpen class="size-5" />
         </summary>
-        <ul class="mt-3 space-y-2">
+        <ul class="border-border bg-background/95 absolute bottom-14 start-0 max-h-[60vh] w-[min(20rem,calc(100vw-2rem))] space-y-2 overflow-y-auto rounded-lg border p-3 shadow-xl backdrop-blur-lg">
+          <li class="text-muted-foreground mb-2 border-b pb-2 text-xs font-medium">
+            {t.post.tableOfContents}
+          </li>
           {items.map(item => (
             <li class:list={{ "ms-3": item.depth === 3 }}>
               <a
@@ -102,6 +110,7 @@ const t = useTranslations(locale);
         if (targetIndex < 0) return;
         clickedIndex = targetIndex;
         setActive(targetIndex);
+        link.closest("details")?.removeAttribute("open");
         window.setTimeout(() => {
           clickedIndex = -1;
           updateActive();
