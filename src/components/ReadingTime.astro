@@ -1,0 +1,18 @@
+---
+import IconClock from "@/assets/icons/IconClock.svg";
+import { useTranslations } from "@/i18n";
+import config from "@/config";
+
+const { minutes } = Astro.props;
+const locale = Astro.currentLocale ?? config.site.lang;
+const t = useTranslations(locale);
+const label = t.post.readingTime.replace("{{minutes}}", String(minutes));
+---
+
+<span
+  class="text-muted-foreground inline-flex items-center gap-1.5 text-sm"
+  aria-label={label}
+>
+  <IconClock class="size-4" aria-hidden="true" />
+  <span>{label}</span>
+</span>

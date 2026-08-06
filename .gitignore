@@ -1,0 +1,34 @@
+# Astro and build output
+dist/
+.astro/
+public/pagefind/
+
+# Dependencies and package-manager logs
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment and secrets
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Cloudflare local state
+.wrangler/
+.cloudflare/
+
+# Test and tooling output
+coverage/
+.nyc_output/
+
+# Editors and OS files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+.DS_Store
+Thumbs.db

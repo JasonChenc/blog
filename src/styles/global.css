@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "./theme.css";
+@import "./typography.css";
+@import "rehype-callouts/theme/obsidian";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@layer base {
+  * {
+    @apply border-border outline-accent/75;
+    scrollbar-width: auto;
+    scrollbar-color: var(--color-muted) transparent;
+  }
+  a,
+  button,
+  #main-content {
+    @apply outline-accent outline-offset-1 focus-visible:no-underline focus-visible:outline-2 focus-visible:outline-dashed;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility max-w-app {
+  @apply max-w-3xl;
+}
+
+@utility app-layout {
+  @apply max-w-app mx-auto w-full px-4;
+}
+
+@utility nav-shell {
+  @apply max-w-3xl;
+}
+
+.nav-shell {
+  max-width: 48rem;
+  width: 100%;
+  transition-property: max-width, width;
+  transition-duration: 520ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-shell {
+    transition: none;
+  }
+}
+
+.nav-shell.is-wide {
+  max-width: 72rem;
+}
+
+.nav-shell.nav-no-transition {
+  transition: none !important;
+}
+
+@media (max-width: 639px) {
+  .nav-shell.is-wide {
+    max-width: 100%;
+  }
+}
+
+@utility active-nav {
+  @apply relative no-underline;
+}
+
+@utility active-nav-line {
+  @apply text-accent pointer-events-none absolute inset-x-0 -bottom-2 z-10 block h-2 w-full;
+}
+
+.toc-link[aria-current="location"] {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.timeline-list li.timeline-entry {
+  position: relative;
+}
+
+.timeline-list li.timeline-entry::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: -1.6rem;
+  top: 0.65rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 2px solid var(--accent);
+  border-radius: 9999px;
+  background: var(--background);
+}
+
+:target {
+  scroll-margin-block: 1rem;
+}
