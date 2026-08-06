@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "http://localhost:4321/",
+    url: "https://blog.jasonchen.app/",
     title: "JasonChen's Blog",
     description: "一个简洁、响应式、适合长期写作的个人博客。",
     author: "JasonChen",
