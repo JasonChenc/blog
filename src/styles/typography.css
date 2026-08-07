@@ -47,6 +47,10 @@
       @apply border-border mx-auto border;
     }
 
+    .post-cover {
+      @apply border-0! my-8 w-full rounded-xl;
+    }
+
     img[role="button"] {
       @apply cursor-zoom-in;
 

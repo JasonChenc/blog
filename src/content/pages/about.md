@@ -3,11 +3,11 @@ title: "关于我"
 description: "JasonChen 的个人博客与数字工作台"
 ---
 
+<img class="post-cover" src="/jasonchen-logo.svg" alt="JasonChen" width="640" height="192" />
+
 ## JasonChen
 
 > 记录技术，保存灵感，也收藏那些值得反复打开的东西。
-
-<img src="/jasonchen-logo.svg" alt="JasonChen" width="640" height="192" />
 
 我目前工作并生活在深圳。这里是我的个人博客，也是一个持续整理中的数字工作台：记录工作中的思考，沉淀学习过程，分享技术实践，并收藏一些好用、好玩、值得探索的网站。
 

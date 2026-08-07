@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AstroPaper blog</title>
+  <desc id="desc">从 AstroPaper 模板到 JasonChen 的个人博客</desc>
+  <rect width="1200" height="630" fill="#07121f"/>
+  <path d="M0 520 360 170l210 210L910 40l290 290v300H0Z" fill="#0e7490" opacity=".22"/>
+  <text x="100" y="220" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700">AstroPaper</text>
+  <text x="104" y="285" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="30">我的 Astro 博客部署记录</text>
+  <rect x="104" y="360" width="170" height="8" rx="4" fill="#22d3ee"/>
+  <text x="104" y="445" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="26">导航 · 目录 · 阅读进度 · Cloudflare</text>
+</svg>

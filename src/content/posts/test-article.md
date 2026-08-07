@@ -9,6 +9,8 @@ tags:
 draft: false
 ---
 
+<img class="post-cover" src="/astropaper-cover.svg" alt="AstroPaper 博客部署记录封面" width="1200" height="630" />
+
 这是个人博客的第一篇记录，整理这次从 AstroPaper 模板出发，搭建个人站点的过程。它既是一次部署备忘，也记录了我对原主题做的几项调整。
 
 ## 选择 AstroPaper

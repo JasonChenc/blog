@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">MoonTVPlus with Coolify</title>
+  <desc id="desc">用 Coolify 部署 MoonTVPlus 和 Selene</desc>
+  <rect width="1200" height="630" fill="#0b1220"/>
+  <circle cx="1040" cy="100" r="190" fill="#1d4ed8" opacity=".22"/>
+  <circle cx="160" cy="560" r="230" fill="#0ea5e9" opacity=".12"/>
+  <text x="96" y="170" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">MoonTVPlus</text>
+  <text x="100" y="225" fill="#93c5fd" font-family="Arial, Helvetica, sans-serif" font-size="28">Selene · Coolify · Docker Compose</text>
+  <g transform="translate(100 310)">
+    <rect width="260" height="150" rx="18" fill="#111c33" stroke="#38bdf8" stroke-opacity=".7"/>
+    <text x="130" y="68" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle">Coolify</text>
+    <text x="130" y="108" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">部署与日志</text>
+  </g>
+  <path d="M390 385h125" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/><path d="m495 365 30 20-30 20" fill="none" stroke="#38bdf8" stroke-width="4"/>
+  <g transform="translate(560 310)">
+    <rect width="260" height="150" rx="18" fill="#111c33" stroke="#60a5fa" stroke-opacity=".7"/>
+    <text x="130" y="68" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="middle">MoonTVPlus</text>
+    <text x="130" y="108" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">聚合与搜索</text>
+  </g>
+  <path d="M850 385h125" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/><path d="m945 365 30 20-30 20" fill="none" stroke="#38bdf8" stroke-width="4"/>
+  <g transform="translate(1010 310)">
+    <rect width="110" height="150" rx="18" fill="#111c33" stroke="#a5f3fc" stroke-opacity=".7"/>
+    <text x="55" y="68" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Selene</text>
+    <text x="55" y="108" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle">客户端</text>
+  </g>
+  <text x="100" y="555" fill="#64748b" font-family="Arial, Helvetica, sans-serif" font-size="22">我的一次自托管部署记录</text>
+</svg>
