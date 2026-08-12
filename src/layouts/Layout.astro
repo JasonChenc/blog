@@ -6,6 +6,7 @@ import { resolveDefaultOgImagePath } from "@/utils/resolveDefaultOgImagePath";
 import { getAssetPath } from "@/utils/withBase";
 import config from "@/config";
 import "@/styles/global.css";
+import CloudflareAnalytics from "@/components/CloudflareAnalytics.astro";
 
 type Props = {
   title?: string;
@@ -55,6 +56,8 @@ const rssHref = getRelativeLocaleUrl(
     <meta name="description" content={description} />
     <meta name="author" content={site.author} />
     <link rel="sitemap" href={getAssetPath("sitemap-index.xml")} />
+
+    <CloudflareAnalytics />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />

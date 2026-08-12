@@ -8,6 +8,8 @@ export default {
     about: "关于",
     archives: "归档",
     search: "搜索",
+    links: "友链",
+    tools: "工具箱",
   },
   post: {
     publishedAt: "发布于",
@@ -51,6 +53,10 @@ export default {
     archivesDesc: "我发布过的全部文章。",
     searchTitle: "搜索",
     searchDesc: "搜索任意文章……",
+    linksTitle: "友情链接",
+    linksDesc: "记录我愿意推荐的个人博客、项目和网站。",
+    toolsTitle: "个人工具箱",
+    toolsDesc: "整理工作、学习和日常会反复用到的工具。",
   },
   a11y: {
     skipToContent: "跳转到主要内容",

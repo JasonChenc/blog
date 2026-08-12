@@ -8,6 +8,8 @@ export default {
     about: "About",
     archives: "Archives",
     search: "Search",
+    links: "Links",
+    tools: "Tools",
   },
   post: {
     publishedAt: "Published at",
@@ -55,6 +57,10 @@ export default {
 
     searchTitle: "Search",
     searchDesc: "Search any article ...",
+    linksTitle: "Links",
+    linksDesc: "Personal blogs, projects, and websites I recommend.",
+    toolsTitle: "Toolbox",
+    toolsDesc: "Tools I use regularly for work, learning, and everyday tasks.",
   },
   a11y: {
     skipToContent: "Skip to content",

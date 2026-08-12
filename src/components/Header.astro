@@ -125,6 +125,32 @@ const isActive = (path: string) => {
               }
             </a>
           </li>
+          <li class="col-span-2">
+            <a
+              href={getRelativeLocaleUrl(locale, "links")}
+              data-nav-path="/links"
+              class:list={["relative", { "active-nav": isActive("/links") }]}
+            >
+              {t.nav.links}
+              <IconUnderline
+                aria-hidden="true"
+                class:list={["active-nav-line", { "opacity-0": !isActive("/links") }]}
+              />
+            </a>
+          </li>
+          <li class="col-span-2">
+            <a
+              href={getRelativeLocaleUrl(locale, "tools")}
+              data-nav-path="/tools"
+              class:list={["relative", { "active-nav": isActive("/tools") }]}
+            >
+              {t.nav.tools}
+              <IconUnderline
+                aria-hidden="true"
+                class:list={["active-nav-line", { "opacity-0": !isActive("/tools") }]}
+              />
+            </a>
+          </li>
           {
             features.showArchives && (
               <li class="col-span-2">

@@ -6,6 +6,8 @@ export interface UIStrings {
     about: string;
     archives: string;
     search: string;
+    links: string;
+    tools: string;
   };
   post: {
     publishedAt: string;
@@ -53,6 +55,12 @@ export interface UIStrings {
 
     searchTitle: string;
     searchDesc: string;
+
+    linksTitle: string;
+    linksDesc: string;
+
+    toolsTitle: string;
+    toolsDesc: string;
   };
   a11y: {
     skipToContent: string;
