@@ -66,3 +66,6 @@ draft: false
 - [（二）这一刀砍下去，怎么听着这么没劲](/posts/agent-brawl-02/)
 - [（三）手机按键都摆好了，我把手操删了](/posts/agent-brawl-03/)
 - [（四）给战士全加力量，给自己加了一堆活](/posts/agent-brawl-04/)
+- [（五）角色画好了，刀尖怎么少了一截？](/posts/agent-brawl-05/)
+- [（六）明明砍到了，怎么没掉血？](/posts/agent-brawl-06/)
+- [（七）关掉画室以后，谁还在帮我画？](/posts/agent-brawl-07/)
